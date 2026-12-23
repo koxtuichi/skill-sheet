@@ -38,4 +38,9 @@ ai:
 - Gemini EmbeddingのベクトルRAG、再ランキング、根拠付き回答を設計・実装
 - GitHub Actionsで検索データの差分更新・PR要約・CI自動化
 - 個人開発ではChatGPT・Antigravity、Python、Node.js、FFmpeg等を利用
-qualification_reason: エンジニアになる前、プログラミングの知識を示せるものが必要だと考え、この資格を取得しました。
+qualification_date: 2017年11月取得
+personal_summary:
+- 個人では、[[Next.js]]（[[Next.js(AppRouter)|App Router]]）・[[SemanticUI（StyledComponent）|Semantic UI]]を使ったブログ運用システムを開発。[[Notion API]]や[[TweePy(TwitterAPI)|Tweepy]]で記事・画像を連携し、[[Vercel]]・[[AWS
+  Lambda]]を利用。[[OpenAI API]]で対話アプリも試作しました。
+- '[[Three.js]]・[[A-Frame (React)|A-Frame]]でVR写真展を試作し、[[Google Maps API]]を利用した訪問場所記録アプリや、[[Phaser3|Phaser 3]]によるWebホラーゲームを制作しました。'
+- 現在は[[ChatGPT]]・[[Antigravity]]を活用したシステム開発と動画制作に取り組んでいます。[[Python / Pillow|Python・Pillow]]で画像を描画し、[[Node.js / FFmpeg / Remotion|Node.js・FFmpeg・Remotion]]で音声、字幕、映像の合成・編集・書き出しを自動化しています。
