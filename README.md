@@ -3,9 +3,9 @@
 営業用のWeb職務経歴書。YAMLから静的HTMLを生成します。
 
 - `data/profile.yaml`: 自己紹介、マネジメント実績、主要な自走領域
-- `data/work.yaml`: 実務における技術・経験期間・対応レベル
+- `data/work.yaml`: 実務における技術・対応レベル・実務内容
 - `data/career.yaml`: 職務経歴・担当内容
-- `data/personal.yaml`: 個人開発と学習
+- `data/personal.yaml`: 個人開発と学習（対応レベル順）
 - `scripts/build.py`: YAMLの読み込みとHTML生成
 - `dist/index.html`: 生成されたプレビュー（自動生成、直接編集不要）
 
