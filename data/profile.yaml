@@ -32,22 +32,21 @@ autonomous:
   tech: C# / ASP.NET / SQL Server / PHP / Laravel / Firestore
 qualification: Python3エンジニア認定基礎試験
 ai:
+- title: 設計書の管理改善（YAML化）
+  challenge: スプレッドシートの設計書は、変更差分をコードと一緒に確認・レビューしづらかった。
+  improvement: 設計書をYAMLに移行し、Gitで差分管理できるようにした。AIでも仕様を参照しやすい形式に整え、設計書と実装を突き合わせる開発環境を整備した。
 - title: 仕様の照合・不具合の調査
-  ai_role: Claude CodeとMCPで、Jiraの課題、Confluenceの仕様、Figmaのデザイン、Slackの経緯、コードを横断して調査。仕様の差異や不具合の経緯を整理させる。
-  human_role: 調査手順を再利用可能なスキルとして整備し、AIの指摘を元の資料・実装と突き合わせて、修正の要否や対応方針を判断する。
-  approach: 設計書はスプレッドシートからYAMLへ移行し、Gitで変更差分を確認できるようにした。Claude Artifactsは検討内容・成果物の共有に活用。
+  challenge: 仕様、デザイン、実装、変更経緯が複数のツールに分散し、不具合調査のたびに情報を横断して確認する必要があった。
+  improvement: Claude CodeとMCPでJira・Confluence・Figma・Slack・コードを横断調査するスキルを作成。仕様の食い違いや不具合の経緯を整理し、根拠を確認できるようにした。Claude Artifactsも検討結果の共有に活用した。
 - title: 開発ルールの整備・コードレビュー
-  ai_role: Claude CodeのスキルでPRのローカル確認やレビュー指摘への対応を支援。CodeRabbitで変更内容に対するレビュー指摘を出す。
-  human_role: AGENTS.mdに開発ルールを整理し、ディレクトリごとの規約や既存wikiとの整合性を管理。指摘を取捨選択し、必要な修正やレビューを担当する。
-  approach: AIに毎回異なる説明をするのではなく、ルール・調査手順を共通化して日々の実務で繰り返し利用。
+  challenge: 開発規約が社内wikiなどに分散し、AIへの指示やレビュー時の確認手順を統一しづらかった。
+  improvement: AGENTS.mdにディレクトリ別の開発規約を整理し、wikiとの重複・差異を見直した。Claude CodeのスキルとCodeRabbitを使い、PRのローカル確認やレビュー指摘への対応を共通の手順で行えるようにした。
 - title: 社内ナレッジ検索へのRAG実装
-  ai_role: Gemini Embeddingで検索用のベクトルを生成し、LLMで検索候補の再ランキングと根拠付き回答の生成を行う。
-  human_role: 検索単位とインデックス、コサイン類似度による検索、根拠のない候補を除外する条件、差分更新の仕組みを設計・実装し、回帰テストで検証。
-  approach: AIに検索全体を任せず、検索処理と根拠の確認を分離。未変更データは再計算せず、呼び出し回数を削減する仕組みを実装。
+  challenge: 社内の文書やメッセージから必要な情報を探すのに手間がかかり、AIの回答にも根拠となる資料の確認が必要だった。
+  improvement: Gemini Embeddingによるベクトル検索、LLMの再ランキング、根拠付き回答を実装。裏付けのない候補を除外し、検索結果と参照元を確認できるようにした。差分更新で未変更データの再計算や不要なLLM呼び出しを減らす仕組みも実装した。
 - title: 開発チームの反復作業を自動化
-  ai_role: AI関連ニュースの整理や次回のLT案の作成など、開発チームで繰り返し発生する情報整理を支援。
-  human_role: Confluenceへの資料作成の仕組みを構築。別途GitHub ActionsでPRの変更ファイル一覧・サマリーを出す処理を作り、対象ファイルの除外や重複実行時の制御を設計した。
-  approach: AIの出力と定型的な処理を組み合わせ、チームが確認・活用できる形で情報を残す。
+  challenge: AI関連ニュースの整理、技術共有会の資料作成、PRの変更内容の把握など、定期的な情報整理が必要だった。
+  improvement: AIを活用してニュースとLT案を整理し、Confluenceに資料を作成する仕組みを構築。別途GitHub ActionsでPRの変更ファイル一覧・サマリーを自動生成し、チームで確認しやすい形にした。
 qualification_date: 2017年11月取得
 personal_summary:
 - 個人では、[[Next.js]]（[[Next.js(AppRouter)|App Router]]）・[[SemanticUI（StyledComponent）|Semantic UI]]を使ったブログ運用システムを開発。[[Notion API]]や[[TweePy(TwitterAPI)|Tweepy]]で記事・画像を連携し、[[Vercel]]・[[AWS

@@ -85,7 +85,7 @@ def linked(value,context='work',exclude=None):
  return ''.join(out).replace('\n','<br>')
 
 def ai_item(x):
- return f'<li class="ai-case"><strong>{linked(x["title"])}</strong><p><strong>AIに任せた部分：</strong>{linked(x["ai_role"])}</p><p><strong>自分が担当した部分：</strong>{linked(x["human_role"])}</p><p><strong>工夫：</strong>{linked(x["approach"])}</p></li>'
+ return f'<li class="ai-case"><strong>{linked(x["title"])}</strong><p><strong>課題：</strong>{linked(x["challenge"])}</p><p><strong>改善：</strong>{linked(x["improvement"])}</p></li>'
 
 def lead(x):
  return f'<li><strong>{linked(x["title"])}</strong><p>{linked(x["description"])}</p></li>'
