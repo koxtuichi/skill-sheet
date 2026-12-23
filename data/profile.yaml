@@ -1,0 +1,51 @@
+name: 杉本 光一
+title: Webフロントエンドエンジニア／チームリーダー
+updated: '2026-12-23'
+summary: React・TypeScriptで業務Webアプリケーションの設計・実装を自走し、チームの開発をリード。2023年からチームリーダーを経験し、2チーム・合計8名を取りまとめました。生成AIの開発活用とRAG・業務自動化の実装にも取り組んでいます。
+metrics:
+- value: 2023年〜
+  label: チームリーダー経験
+- value: 2チーム
+  label: 取りまとめたチーム
+- value: 8名
+  label: 合計メンバー数
+- value: 約6年2か月
+  label: React / TypeScript案件経験（概算）
+leadership:
+  title: チームリーダー・マネジメント実績
+  intro: 2023年からチームリーダーとして開発を推進。2チーム・計8名の取りまとめを経験しました。
+  items:
+  - title: チーム運営・プロセス改善
+    description: 補助金案内アプリで開発初期からリードエンジニアとして参画し、KPTを実施。実装の共通化・細分化でメンバーが作業を進めやすい環境づくりを意識。
+  - title: 仕様・関係者間の認識合わせ
+    description: 利用者が操作する手順から仕様を整理し、不足しているAPI・デザインを明確にしてタスク化。関係者との認識を揃えて開発を推進。
+  - title: コードレビュー・品質管理
+    description: 2025年11月以降、216件のレビュー対象PRに関与。QA不具合の再現・調査・修正、テスト整備、依存ツール移行などのレビューも担当。
+  - title: リリース統合・振り返り
+    description: エピック・リリースブランチ統合を担当し、課題管理表やQAチケットから振り返りの論点を整理。開発工程を改善するAIルール・再利用スキルも作成。
+autonomous:
+- title: React・TypeScript
+  label: 自走・レビュー可能
+  body: 要件の具体化、画面コンポーネント、型定義、状態管理、API連携、入力検証、既存コード改修。
+  tech: React / TypeScript / Redux / Material-UI / Formik
+- title: 業務Web開発・テスト
+  label: 設計・実装・レビュー
+  body: 複雑な業務フォーム、印刷・一覧・グラフ、制度変更への対応、単体・結合テスト、QA修正。
+  tech: React Hook Form / Zod / Jest / Postman / GitHub
+- title: 生成AI・RAG・自動化
+  label: 設計・実装・検証
+  body: 検索インデックス、ベクトル検索、LLM再ランキング、根拠付き回答、差分更新、Slack業務フロー実装。
+  tech: Gemini API / Embedding / Node.js / Cloudflare Workers / GitHub Actions
+- title: サーバー・データ処理
+  label: 実務経験（時期別）
+  body: 過去のC#業務システム開発、LaravelのAPI・テスト改善、Firestore CRUD等。Docker・AWS ECSは動作確認・レビューの範囲。
+  tech: C# / ASP.NET / SQL Server / PHP / Laravel / Firestore
+qualification: Python3エンジニア認定基礎試験
+note: 案件期間は確認資料に基づく概算。並行案件は経験年数へ重複加算しない。PR作成75件（52件マージ済み）と旧組織のマージPR117件は集計定義が異なり、レビュー216件とは合算しない。
+ai:
+- Claude Artifactsによる情報・成果物共有
+- スプレッドシート管理の設計書をYAML化し、Git管理へ移行
+- Claude Codeのスキル6本・AI開発ルール整備、MCPによる仕様照合
+- Gemini EmbeddingのベクトルRAG、再ランキング、根拠付き回答を設計・実装
+- GitHub Actionsで検索データの差分更新・PR要約・CI自動化
+- 個人開発ではChatGPT・Antigravity、Python、Node.js、FFmpeg等を利用

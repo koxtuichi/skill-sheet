@@ -1,0 +1,89 @@
+- skill: SemanticUI（StyledComponent）
+  category: ライブラリ
+  project: ブログ運用のシステム
+  learning: false
+  experience: '不要なpropsが渡らないように気をつけて実装していました。
+
+    またコンポーネントが多くなりすぎないように共通化を都度検討しています。'
+- skill: Three.js
+  category: 開発ツール
+  project: ブログ運用のシステム
+  learning: true
+  experience: VR上でカメラを移動できるようにしました。
+- skill: OpenAI API
+  category: 生成AI・RAG
+  project: ブログ運用のシステム
+  learning: false
+  experience: プロンプトの調整による対話アプリの試作。
+- skill: Next.js(AppRouter)
+  category: フロントエンド
+  project: ブログ運用のシステム / VRアプリ
+  learning: true
+  experience: next.jsのAppRouterについては趣味の開発において使用しました。AppRouter以前からの移行を行なっています。
+- skill: A-Frame (React)
+  category: ライブラリ
+  project: VRアプリ
+  learning: true
+  experience: 'webアプリでVRを扱えるライブラリです。
+
+    写真展をVR上で再現できるようにしています。'
+- skill: Vercel
+  category: バックエンド
+  project: ブログ運用のシステム
+  learning: false
+  experience: 個人開発には便利なので毎回使ってます。アナリティクスなども。
+- skill: AWS Lambda
+  category: バックエンド
+  project: ブログ運用のシステム
+  learning: false
+  experience: ''
+- skill: Python3
+  category: バックエンド
+  project: ブログ運用のシステム
+  learning: false
+  experience: Python3エンジニア認定基礎試験 取得
+- skill: TweePy(TwitterAPI)
+  category: ライブラリ
+  project: ブログ運用のシステム
+  learning: false
+  experience: 自分がいいねしたツイートの画像だけを抽出してそれをブログ一覧に載せていました。
+- skill: Google Maps API
+  category: ライブラリ
+  project: 地図Webアプリ
+  learning: false
+  experience: 訪問場所を記録するwebアプリを作りました。
+- skill: Next.js
+  category: フロントエンド
+  project: ブログ運用のシステム
+  learning: false
+  experience: ''
+- skill: Notion API
+  category: ライブラリ
+  project: ブログ運用のシステム
+  learning: false
+  experience: notionのテーブルに登録した画像や、notionのページにある文章、画像、動画をブログに表示させたり、逆にnotionのテーブルへの登録も行えるようにしたりしました。
+- skill: Phaser3
+  category: ライブラリ
+  project: webホラーゲーム
+  learning: false
+  experience: クリックゲーのホラー版みたいなのを作りました。
+- skill: ChatGPT
+  category: 生成AI・RAG
+  project: システム開発・動画制作
+  learning: false
+  experience: 開発・画像生成・字幕・編集のワークフローに利用。
+- skill: Antigravity
+  category: 生成AI・RAG
+  project: システム開発・動画制作
+  learning: false
+  experience: 制作工程・素材生成・編集の自動化、ローカル開発。
+- skill: Python / Pillow
+  category: 言語
+  project: 動画制作・自動化
+  learning: false
+  experience: 画像描画、素材生成・動画組み立ての補助スクリプト。
+- skill: Node.js / FFmpeg / Remotion
+  category: 開発ツール
+  project: 映像編集・制作自動化
+  learning: false
+  experience: 音声・字幕・映像の合成、カメラワーク、書き出し。

@@ -1,0 +1,390 @@
+- skill: TypeScript
+  category: 言語
+  period: 約6年2か月（案件月数概算）
+  level: コードレビュー可能
+  approach: '・積極的に既存で定義した型を使う（型名でそのpropsなどの意図がわかりやすい）
+
+    ・アサーションはできる限り行わない
+
+    ・anyやunknownは基本使わない'
+  experience: 管理画面のコンポーネント、store、API 型定義、normalizer・initialValues の実装とテスト
+- skill: JavaScript
+  category: 言語
+  period: 2023年時点：約4.3年／2024年〜（約3年）の実務も確認
+  level: コードレビュー可能
+  approach: ''
+  experience: 既存コードの保守、Node.js のスクリプト（PR 影響範囲マップの生成など）
+- skill: PHP
+  category: 言語
+  period: 2023年時点：約0.33年／2026年（数か月）の実務も確認
+  level: 自走・実装可能
+  approach: ''
+  experience: 'Laravel の PHPUnit テストの改善（テスト時刻の固定、トレイトの追加）
+
+    APIの作成を担当していました。
+
+    '
+- skill: Python
+  category: 言語
+  period: 補助的に使用
+  level: 補助的に使用
+  approach: ''
+  experience: Confluence ページ更新の補助スクリプト、ブランチ状況の同期スクリプト
+- skill: Shell (bash/zsh)
+  category: 言語
+  period: 補助的に使用
+  level: 補助的に使用
+  approach: ''
+  experience: 制度改定ごとのバージョン への一括移管用スクリプト（対象の洗い出し・移動・確認）
+- skill: YAML
+  category: 言語
+  period: 2026年
+  level: 実務経験あり
+  approach: ''
+  experience: 画面項目書（仕様）を YAML で記述
+- skill: React
+  category: フロントエンド
+  period: 約6年2か月（案件月数概算）
+  level: コードレビュー可能
+  approach: '・スクロールイベントなどのレンダリングを避けたい箇所ではuseRefを積極的に使う
+
+    ・useCallbackやuseMemoなどを積極的に使って無駄なレンダリングを抑える'
+  experience: クラスコンポーネントから関数コンポーネントへの書き換え、共通コンポーネントの作成、モーダル・印刷プレビューの実装
+- skill: Redux / react-redux
+  category: フロントエンド
+  period: 2024年〜
+  level: 自走・実装可能
+  approach: ''
+  experience: 画面専用 store の追加、dispatcher の戻り値設計（Promise）、使われない action・state の削除レビュー
+- skill: Formik
+  category: フロントエンド
+  period: 2024年〜
+  level: 実務経験あり
+  approach: ''
+  experience: 利用実績・事業所設定・利用者設定のフォーム、バリデーション、差分送信・セット送信
+- skill: Material-UI (v3)
+  category: フロントエンド
+  period: 2023年時点：約2.42年／2024年〜の実務も確認
+  level: コードレビュー可能
+  approach: ''
+  experience: withStyles / createStyles によるスタイル定義、インライン style の解消
+- skill: date-fns
+  category: フロントエンド
+  period: 2026年
+  level: 実務経験あり
+  approach: ''
+  experience: 日付パース、表示月変換、ローカル日付生成のユーティリティ化
+- skill: Yjs（CRDT）による同時編集
+  category: フロントエンド
+  period: 2026年
+  level: レビュー・確認
+  approach: ''
+  experience: 記録の同時編集機能のレビュー、動作確認、hook 分割のリファクタ案の提示
+- skill: Laravel
+  category: バックエンド
+  period: 2026年
+  level: 自走・実装可能
+  approach: ''
+  experience: API の単体テストの改善、結合テスト用 Postman Collection の作成
+- skill: API 設計・型定義（OpenAPI / Swagger）
+  category: バックエンド
+  period: 2026年
+  level: 自走・実装可能
+  approach: ''
+  experience: API 仕様書と型定義の突き合わせ、Swagger の定義追加（超過判定）
+- skill: Jest / React Testing Library
+  category: テスト
+  period: 2024年〜
+  level: 実務経験あり
+  approach: ''
+  experience: normalizer・initialValues・コンポーネントの単体テスト、GWT 形式への統一、factory 化
+- skill: PHPUnit
+  category: テスト
+  period: 2026年
+  level: 自走・実装可能
+  approach: ''
+  experience: Carbon::setTestNow による時刻固定、FreezesTime トレイトの追加、dataProvider の修正
+- skill: Storybook / Ladle / VRT
+  category: テスト
+  period: 2026年
+  level: 自走・実装可能
+  approach: ''
+  experience: ストーリーの追加と修正、マージで壊れた Storybook の復旧、ビジュアルリグレッションテスト
+- skill: Postman
+  category: テスト
+  period: 2026年
+  level: 自走・実装可能
+  approach: ''
+  experience: 結合テストの Collection 作成（ログインの集約、テストケースの整理）
+- skill: 手動の動作確認・不具合再現
+  category: テスト
+  period: 2024年〜
+  level: 自走・実装可能
+  approach: ''
+  experience: 再現動画・スクリーンショットの作成、DevTools でのオフライン再現、2 端末での同時編集の確認
+- skill: Knip（未使用コード検出）
+  category: 開発ツール
+  period: 2026年
+  level: レビュー・確認
+  approach: ''
+  experience: 未使用ファイル・export・引数の削除のレビュー、CI でのエラー化のレビュー
+- skill: ESLint / Prettier / Oxlint / Oxfmt
+  category: 開発ツール
+  period: 2024年〜
+  level: 実務経験あり
+  approach: ''
+  experience: 既存ルールでの開発、Oxlint・Oxfmt への移行 PR のレビュー
+- skill: CodeRabbit
+  category: 開発ツール
+  period: 2026年
+  level: 実務経験あり
+  approach: ''
+  experience: AI レビューの指摘の取捨選択と対応
+- skill: GitHub Actions
+  category: CI/CD・インフラ
+  period: 過去実務（期間未記載）／2026年の実務も確認
+  level: 自走・実装可能
+  approach: ・1日100回の上限
+  experience: 'PR の変更ファイル一覧とサマリーを出すワークフローの作成、デプロイの OIDC 化のレビュー
+
+    ESLintをGithubActions上で行うようにしました'
+- skill: Docker / Redis / AWS ECS（レビュー・確認の範囲）
+  category: CI/CD・インフラ
+  period: 2026年
+  level: レビュー・確認
+  approach: ''
+  experience: 同時編集サーバー（業務システム）のローカル起動と動作確認
+- skill: Rsbuild / Vitest
+  category: 開発ツール
+  period: 2026年
+  level: レビュー・確認
+  approach: ''
+  experience: Rsbuild でのビルド、Jest から Vitest への移行 PR のレビュー
+- skill: Git / GitHub
+  category: 開発ツール
+  period: 2023年時点：約3年／2024年〜の実務も確認
+  level: 実務経験あり
+  approach: '・mergeとrebaseの使い分け
+
+    rebase: プライベートブランチへメインブランチを取り込みたいとき（自分の変更がわかりやすい）
+
+    merge: メインブランチへプライベートブランチを取り込みたいとき
+
+    ・githubActionsでeslintなどを使って検証する'
+  experience: エピックブランチとリリースブランチの統合、コンフリクトの解消、worktree を使った並行レビュー
+- skill: Claude Code / Cursor / GitHub Copilot
+  category: 生成AI・RAG
+  period: 2026年
+  level: 自走・実装可能
+  approach: ''
+  experience: AGENTS.md（コーディングルール）の整備、Claude Code のスキル 6 本の作成と運用、Copilot のエージェント定義
+- skill: MCP 連携（Jira / Confluence / Slack / Figma / Google Sheets）
+  category: 生成AI・RAG
+  period: 2026年
+  level: 実務経験あり
+  approach: ''
+  experience: チケット・仕様書・Slack・コードを横断した調査と整合性チェックの自動化
+- skill: Confluence / 仕様書・手順書
+  category: 設計・業務
+  period: 2024年〜
+  level: 自走・実装可能
+  approach: ''
+  experience: API ディレクトリ移管の手順書の更新、論点整理ページの作成、案件の振り返り資料、ブランチ状況ページ
+- skill: 画面項目書（仕様の YAML 化）
+  category: 設計・業務
+  period: 2026年
+  level: 自走・実装可能
+  approach: ''
+  experience: 定型文案件で日々の記録・業務日誌・支援記録などの項目書を種別ごとに作成
+- skill: Obsidian
+  category: 設計・業務
+  period: 2026年
+  level: 実務経験あり
+  approach: ''
+  experience: PR ごとの影響範囲を案件単位でまとめるナレッジグラフ
+- skill: Jira
+  category: 設計・業務
+  period: 2024年〜
+  level: 実務経験あり
+  approach: ''
+  experience: SML / 業務システム /  / KNOWIGN / TMPL などのチケットで開発
+- skill: Figma
+  category: 設計・業務
+  period: 2023年時点：約3年／2024年〜の実務も確認
+  level: 実務経験あり
+  approach: ''
+  experience: デザインとの差異の確認と修正（余白・括弧表記など）
+- skill: 障害福祉サービスの報酬・請求
+  category: 設計・業務
+  period: 2024年〜
+  level: 自走・実装可能
+  approach: ''
+  experience: 加算・減算（処遇改善加算、身体拘束廃止未実施減算、欠席時対応加算、定員超過減算など）、地域区分、開所日、延べ利用者数、サービス提供実績記録票
+- skill: React Router
+  category: フロントエンド
+  period: 2023年時点：約2.42年
+  level: コードレビュー可能
+  approach: '・Linkコンポーネントを使用する（必要なデータなどの受け渡しも）
+
+    ・認証済み・未認証のユーザーでルーティングをわける'
+  experience: ''
+- skill: Redux
+  category: フロントエンド
+  period: 2023年時点：約2.42年
+  level: コードレビュー可能
+  approach: '・過剰に使用しないようにしました。コンポーネント固有の状態はuseStateを使うにし、reduxでは複数のコンポーネントで使う値を管理するようにしました。
+
+    ・実装前に状態管理について計画する'
+  experience: ''
+- skill: Zod
+  category: ライブラリ
+  period: 2023年時点：約0.5年
+  level: コードレビュー可能
+  approach: '・型定義をしっかり行う（anyは使わない）
+
+    ・共通のバリデーションロジックはまとめる
+
+    ・refineを使う前に既存のもので検証できないか検討する'
+  experience: ''
+- skill: TanStack Table
+  category: ライブラリ
+  period: 2023年時点：約0.5年
+  level: コードレビュー可能
+  approach: ''
+  experience: テーブルのライブラリです
+- skill: Chakra UI
+  category: ライブラリ
+  period: 2023年時点：約0.5年
+  level: コードレビュー可能
+  approach: '・外部ファイル等にスタイルを書くと混乱してしまいやすいので、スタイルの定義は基本コンポーネントに直接書きたい
+
+    ・StylePropsが便利なので積極的に使いたい'
+  experience: ''
+- skill: ASP.NET
+  category: ライブラリ
+  period: 2023年時点：約1年
+  level: 自走・実装可能
+  approach: ''
+  experience: ''
+- skill: SQL Server
+  category: バックエンド
+  period: 2023年時点：約2.83年
+  level: 自走・実装可能
+  approach: ''
+  experience: ''
+- skill: webpack
+  category: 開発ツール
+  period: 過去実務（期間未記載）
+  level: 実務経験あり
+  approach: ''
+  experience: ''
+- skill: WPF
+  category: ライブラリ
+  period: 2023年時点：約1.67年
+  level: 自走・実装可能
+  approach: ''
+  experience: ''
+- skill: tablesorter
+  category: ライブラリ
+  period: 2023年時点：約0.33年
+  level: 自走・実装可能
+  approach: ''
+  experience: ''
+- skill: Next.js
+  category: フロントエンド
+  period: 2023年時点：約1年
+  level: コードレビュー可能
+  approach: '・SSGとSSRの使い分け
+
+    SSGは静的な説明ページなど
+
+    SSRはグラフなどがある画面など'
+  experience: ''
+- skill: Firestore
+  category: フロントエンド
+  period: 2023年時点：約2.42年
+  level: コードレビュー可能
+  approach: '・セキュリティルールは必須
+
+    ・データのアクセスパターンを考えてドキュメントとコレクションの設計を行う'
+  experience: ''
+- skill: MySQL
+  category: バックエンド
+  period: 2023年時点：約0.33年
+  level: 自走・実装可能
+  approach: ''
+  experience: ''
+- skill: Node.js
+  category: バックエンド
+  period: 2023年時点：約1年
+  level: 自走・実装可能
+  approach: ''
+  experience: ''
+- skill: jQuery
+  category: ライブラリ
+  period: 2023年時点：約1.08年
+  level: 自走・実装可能
+  approach: ''
+  experience: ''
+- skill: CSS
+  category: フロントエンド
+  period: 2023年時点：約4.3年
+  level: コードレビュー可能
+  approach: ・idは一意となるような名前を考える（長い名前）
+  experience: ''
+- skill: babel
+  category: 開発ツール
+  period: 過去実務（期間未記載）
+  level: 実務経験あり
+  approach: ''
+  experience: ''
+- skill: React Hook Form
+  category: ライブラリ
+  period: 2023年時点：約1.3年
+  level: コードレビュー可能
+  approach: '・watchよりもgetValueを使うようにする
+
+    （パフォーマンスが落ちてしまうかもしれないため）
+
+    ・初期化したいときはsetValueではなくreset関数を使う（わかりやすい）'
+  experience: ''
+- skill: ApexCharts
+  category: ライブラリ
+  period: 2023年時点：約1.4年
+  level: コードレビュー可能
+  approach: '・Y軸などを複数設定する際はグラフデータ分だけで設定を用意する
+
+    ・useEffectではレンダリング終了しておらず、グラフ内のクラスが読み取れないので、setIntervalなどを利用する代替案が必要'
+  experience: グラフのライブラリです
+- skill: C#
+  category: 言語
+  period: 2023年時点：約2.83年
+  level: 自走・実装可能
+  approach: ''
+  experience: 'API作成をしていました。
+
+    LINQを使っています。'
+- skill: Claude / Artifacts
+  category: 生成AI・RAG
+  period: 2026年
+  level: 実務経験あり
+  approach: 成果物・設計や仕様検討の情報共有に活用。
+  experience: チャットだけでなくArtifactsを利用した共有。
+- skill: ベクトルRAG / Embedding
+  category: 生成AI・RAG
+  period: 2026年5月
+  level: 自走・実装可能
+  approach: 検索根拠を残し、失敗と0件を区別。
+  experience: 社内発言の検索単位・インデックス生成、Gemini Embedding、コサイン類似度、LLM再ランキング、根拠付き回答、差分更新と回帰テスト。
+- skill: Gemini API
+  category: 生成AI・RAG
+  period: 2026年5月
+  level: 自走・実装可能
+  approach: 根拠のない検索候補を除外。
+  experience: Embedding・再ランキング・回答生成、呼び出し回数削減の実装。
+- skill: Cloudflare Workers / Slack API
+  category: 生成AI・RAG
+  period: 2026年5月
+  level: 自走・実装可能
+  approach: 処理時間、障害時の挙動、再実行を意識。
+  experience: Slackナレッジ検索のWorker、申請・承認・レポートフローのGitHub連携。

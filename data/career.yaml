@@ -1,0 +1,540 @@
+- project: 障害福祉事業所向け業務Webシステム
+  start: 2024-01
+  end: 2026-12
+  role: 管理画面のフロントエンド実装、API型・テスト、QA、仕様書・レビュー、エピック／リリース統合、AI活用推進
+  technologies: React / TypeScript / Redux / Formik / Material-UI / Jest / Laravel / GitHub Actions /
+    Claude Code
+  review: true
+  from_initial: null
+  notes: 資料で確認できた活動期間。2025年11月以降作成PR75件、旧組織マージPR117件、レビュー対象PR216件（集計定義は異なる）。詳細は案件ページ。
+  details: '## 主な案件内の担当施策（24件）
+
+
+    ### 移動支援 サービス提供記録・自治体情報
+
+    2024年1月｜フロントエンド実装
+
+
+    自治体情報画面（CSV 以外）、サービス提供記録の一覧（日ごと・月ごと）と新規・編集画面を実装。POST データの見直し、月ごと一覧が更新されない不具合を修正
+
+
+    技術：React / TypeScript / Formik / Redux
+
+
+    実績：PR 9件
+
+
+    ### R6（令和6年度）報酬改定対応
+
+    2024年2月〜6月｜フロントエンド実装（多種別を横断）
+
+
+    報酬改定のバージョン管理（制度改定バージョン）に合わせ、事業所設定・利用者設定・利用実績モーダル・サービス提供実績記録票を種別ごとに改修。緊急時受入加算、集中的支援加算、ピアサポート実施加算、身体拘束廃止未実施減算、虐待防止措置未実施減算、処遇改善加算、地域区分の見直しなどに対応。請求書
+    PDF のクラスコンポーネントを関数コンポーネントに書き換え
+
+
+    技術：React / TypeScript / Formik / Redux / Material-UI
+
+
+    実績：PR 約60件。対象は地域移行・地域定着・施設入所・就労定着・IAB・自立訓練・生活介護・同行援護・重度訪問介護・行動援護
+
+
+    ### 生活介護 アセスメント・モニタリング
+
+    2024年5月〜6月｜フロントエンド実装
+
+
+    個別支援計画の計画目標モーダル、モニタリングの印刷確認モーダルを実装
+
+
+    技術：React / TypeScript
+
+
+    実績：PR 2件
+
+
+    ### プライバシーポリシー対応
+
+    2024年6月｜フロントエンド実装
+
+
+    アカウントアクティベーション画面を対応
+
+
+    技術：React / TypeScript
+
+
+    実績：PR 1件
+
+
+    ### 利用者検索フィルターの仕様統一 / 施設切替画面
+
+    2024年6月〜8月｜フロントエンド実装
+
+
+    GH・施設入所・計画相談・障害児で利用者検索フィルターの仕様をそろえる。「退所者の非表示」の初期値と文言を修正。施設切替画面に事業所の種別を表示
+
+
+    技術：React / TypeScript
+
+
+    実績：PR 約10件
+
+
+    ### 多機能/主従設定を 権限を持つ従業員だけに制限
+
+    2024年8月｜フロントエンド実装（全種別への横展開）
+
+
+    多機能/主従設定を 権限を持つ従業員だけが変更できるようにし、12種別に展開。Tips、トグル・ラジオボタンの非活性表示も対応し、関連項目を共通化
+
+
+    技術：React / TypeScript / Material-UI
+
+
+    実績：PR 約20件
+
+
+    ### 記録の一括印刷・特定項目のダウンロード
+
+    2024年10月｜フロントエンド実装
+
+
+    施設入所・生活介護の記録の一括印刷、GH・施設入所・生活介護の「支援記録 特定項目のダウンロード」モーダルを実装
+
+
+    技術：React / TypeScript
+
+
+    実績：PR 4件
+
+
+    ### 計画相談 サービス計画カスタム
+
+    2025年2月〜4月｜フロントエンド実装
+
+
+    印刷プレビューの利用者情報ブロック、週間計画表ブロックのコンポーネントを実装。リリース PR を担当
+
+
+    技術：React / TypeScript
+
+
+    実績：PR 3件
+
+
+    ### 就労選択支援 市町村の定める額
+
+    2025年10月｜フロントエンド実装
+
+
+    就労選択支援に「市町村の定める額」を対応し、develop との取り込みとコンフリクトを解消
+
+
+    技術：React / TypeScript
+
+
+    実績：PR 2件
+
+
+    ### 新会社への移管
+
+    2025年11月｜リリース担当
+
+
+    12月リリースの反映 PR（業務システム / 業務システム）を担当
+
+
+    技術：Git / GitHub
+
+
+    実績：PR 2件
+
+
+    ### AI 向けコーディングルールの整備（AGENTS.md）
+
+    2026年1月〜2月｜提案・作成
+
+
+    コーディングルールを AGENTS.md にまとめ、ディレクトリごとに整理。社内 wiki との差異と重複をなくす
+
+
+    技術：Markdown / Claude Code / Cursor
+
+
+    実績：PR ほか
+
+
+    ### PR の変更ファイル一覧を出すワークフロー
+
+    2026年6月〜7月｜作成
+
+
+    PR の変更ファイル一覧とサマリーをコメントで出す GitHub Actions を作成。テストファイルの除外、ワークフローが重なったときに最新を優先する処理を追加
+
+
+    技術：GitHub Actions / Shell
+
+
+    実績：PR
+
+
+    ### 集計表・定員超過減算の判定見直し（業務システム）
+
+    2026年7月〜10月｜フロントエンド実装、エピック・リリース統合の担当
+
+
+    事業所設定・利用実績の API 型定義、種別展開の共通コンポーネント、initialValues・normalizer のテスト（5種別）、開所日モーダル（ドメインロジック・UI・store・API
+    型）を実装し、v2024・制度改定バージョン・制度改定バージョン の全種別に展開。請求画面の初期設定未完了の判定を過去3か月に拡張。集計表の Tips 文言、3か月平均アラートを対応。QA 不具合（2051年以降の月、上限月の月送りボタン、Windows
+    での省略表示、通信エラー時のスナックバー）を修正。全体差分 PR、10月リリースへの取り込み、Storybook の復旧と VRT の整備を担当。API 側では結合テストの Postman Collection
+    を作成
+
+
+    技術：React / TypeScript / Redux / date-fns / Jest / Storybook / Ladle / Postman
+
+
+    実績：作成 PR 約40件。全体差分 PR は +18,667 行・+26,125 行規模
+
+
+    ### API の単体テストの時刻依存の解消（）
+
+    2026年8月〜10月｜バックエンドのテスト改善
+
+
+    日付で結果が変わる PHPUnit テストを、Carbon::setTestNow と新しい FreezesTime トレイトで時刻固定。約30ファイルに適用し、レビュー指摘への対応、マージで抜けた
+    use 文の復元も実施
+
+
+    技術：PHP 8.3 / Laravel / PHPUnit / Carbon
+
+
+    実績：PR 5件
+
+
+    ### 欠席時対応加算
+
+    2026年9月｜フロントエンド実装
+
+
+    支援記録の印刷確認モーダルに欠席関連の印刷オプションを追加。生活介護の Excel ダウンロードに欠席時対応加算の4項目を追加し、項目選択で列がずれる不具合を修正
+
+
+    技術：React / TypeScript / Figma
+
+
+    実績：PR 3件（+717 行ほか）
+
+
+    ### 利用実績モーダル「居住する建物」の誤補完
+
+    2026年9月〜10月｜不具合修正
+
+
+    保存済みの実績で、利用者情報の建物が誤って補完される不具合を調査・修正
+
+
+    技術：React / TypeScript
+
+
+    実績：PR 1件
+
+
+    ### 記録の同時編集
+
+    2026年10月〜11月｜レビュー、動作確認、仕様資料の作成
+
+
+    GH・IAB・生活介護・就労選択・就労定着の記録の同時編集 PR をレビュー。2 端末での動作確認とスクリーンショット（同期・入力中・離席・オフライン・再接続など14場面）を作成し、仕様資料（PDF）にまとめる。同時編集用hook
+    を接続・基準値・まとめ役の hook に分けるリファクタ案を提示
+
+
+    技術：Yjs / WebSocket / Redis / React
+
+
+    実績：レビュー 10件以上、提案 PR
+
+
+    ### 報酬改定の準備（制度改定バージョン への移管・未使用コード削除）
+
+    2026年10月〜11月｜実装、レビュー
+
+
+    地域移行支援と同行援護の事業所情報・利用者情報・利用実績を 制度改定バージョン に移管。シェルスクリプトで移動対象・相互参照・fixture を洗い出して一括移動。ほかの種別の移管 PR、定数のバージョン分割、Knip
+    による未使用コード削除の PR をレビュー
+
+
+    技術：TypeScript / Shell / Knip
+
+
+    実績：作成 PR 2件、レビュー約20件
+
+
+    ### API ディレクトリ移管（src/api/requests → src/api/endpoints）
+
+    2026年11月〜12月｜方針整理、手順書の更新
+
+
+    移管先の命名、パラメータ階層の表記、旧ファイルの re-export、1 URL・1 メソッド = 1 ファイルなどの方針を決めて手順書を更新。論点・メリデメ・未決事項を Confluence にまとめる。移管先の一覧（CSV）を作成
+
+
+    技術：TypeScript / Confluence
+
+
+    実績：手順書 v46 に更新
+
+
+    ### ツール移行のレビュー
+
+    2026年11月〜12月｜レビュー
+
+
+    Prettier → Oxfmt、ESLint → Oxlint、Jest → Vitest の移行、デプロイの AWS 認証の OIDC 化の PR をレビュー
+
+
+    技術：Oxlint / Oxfmt / Vitest / GitHub Actions / AWS
+
+
+    実績：レビュー 5件
+
+
+    ### 定型文の画面項目書
+
+    2026年12月｜仕様書（項目書）の作成
+
+
+    日々の記録（就労移行・A型・B型・生活介護・自立訓練）と業務日誌（5種別）の項目書を YAML で作成し、定型文ボタン、閲覧ページと編集モードの分割、同時編集時の動きを記述。ほかのメンバーの項目書
+    PR もレビュー
+
+
+    技術：YAML / Figma / GitHub
+
+
+    実績：コミット 66件、PR 6件、レビュー 9件
+
+
+    ### 案件の振り返りの取りまとめ（業務システム）
+
+    2026年｜取りまとめ
+
+
+    QA チケットの一覧化、専用チャンネルの通読、課題管理表の分類をもとに、振り返りの論点を 5〜6 テーマに整理
+
+
+    技術：Jira / Slack / Google Sheets
+
+
+    実績：論点ごとにチケット・課題 No・Slack のリンクを付けて整理
+
+
+    ### AI 活用の推進
+
+    2026年｜推進役
+
+
+    隔週の「AI に関する LT 会」の資料（AI ニュースのまとめ・次回の LT 案）を Confluence に作る仕組みを作成。Claude Code のスキル（不具合の経緯調査、仕様の突き合わせ、PR
+    のローカル確認、レビュー指摘への対応など）を作り、日々の開発で使用
+
+
+    技術：Claude Code / MCP / Confluence
+
+
+    実績：スキル 6 本
+
+
+    ### 開発補助ツール
+
+    2026年｜作成
+
+
+    PR の影響範囲を案件単位でまとめる Obsidian のナレッジグラフ、Confluence のブランチ状況ページを同期するスクリプト
+
+
+    技術：Node.js / Python / Obsidian
+
+
+    実績：-
+
+
+    ## AI活用
+
+
+    - ClaudeのArtifactsによる情報共有
+
+    - スプレッドシート管理の設計書をYAMLへ移行
+
+    - AI向け開発ルール・スキルの整備'
+- project: 社内ナレッジ検索・RAG・業務自動化（並行活動）
+  start: 2026-05
+  end: 2026-05
+  role: 検索データ整備、Embedding、ベクトル検索、LLM再ランキング、根拠付き回答、差分更新、自動化、回帰テスト
+  technologies: Node.js / JavaScript / Gemini API / Cloudflare Workers / Slack API / GitHub Actions /
+    VitePress
+  review: null
+  from_initial: null
+  notes: 本人のPR確認期間。検索原文の引用、根拠の不足の除外、インデックスの更新・未変更Embeddingの再利用。Slack申請・承認・レポート公開の仕組みも実装。
+  details: '## 開発内容
+
+
+    - RAG：Gemini Embedding、コサイン類似度によるベクトル検索、再ランキング、根拠付き回答生成
+
+    - 検索0件と異常時を区別し、根拠のない候補を除外
+
+    - 日次検索インデックス差分更新、変更のないEmbeddingは再利用
+
+    - 回帰テスト用固定データの作成・検証
+
+    - Slack申請・承認・レポート編集からGitHub PRとナレッジ公開までの連携'
+- project: 補助金案内アプリ
+  start: 2023-04
+  end: 2023-11
+  role: 'フロントエンド
+
+    ・画面開発
+
+    ・zod✖️ReactHookFormによる画面バリデーション
+
+    ・API使用
+
+    ・コンポーネント作成
+
+    ・グラフ実装
+
+    ・リードエンジニア
+
+    ・KPT実施'
+  technologies: React / ApexCharts / Typescript / Javascript / react-hook-form / Figma / Github / ChakraUI
+    / NextJS / TanStack(table) / SpreadSheet / zod / ESLint / GithubActions / CSS3
+  review: true
+  from_initial: true
+  notes: 共通のコンポーネント作成から、入力画面の実装や、iOSの画面表示崩れ対応などの細かいものまで行いました。またzodとReactHookFormを組み合わせたバリデーション実装も行いました。今回の開発ではなるべく１ファイルのコード量を減らし、細分化して、皆が実装しやすい環境であるように意識しました。
+  details: ''
+- project: 販売支援アプリ
+  start: 2022-06
+  end: 2023-02
+  role: 'フロントエンド
+
+    CRUD処理（Firestore）'
+  technologies: React / ApexCharts / Typescript / Material-ui / react-hook-form / Redux / Figma / Firestore
+    / Javascript / HTML5 / CSS3 / Github / React Router
+  review: true
+  from_initial: true
+  notes: 主にグラフ周りを担当しました。画面側での表示と印刷用の画面も別途作成する必要があったのですが、ApexChartsを使用した上でグラフ上の特定の位置に吹き出しを表示するなどは苦労しました。
+  details: ''
+- project: ゲームデータベース
+  start: 2022-02
+  end: 2022-05
+  role: 'フロントエンド
+
+    バックエンド
+
+    コードレビュー'
+  technologies: PHP / Laravel / jQuery / tablesorter / MySQL / HTML5 / CSS3 / Javascript / Github
+  review: true
+  from_initial: false
+  notes: ２０画面ほどに表があり、そのうち何箇所かは表の操作が特殊な仕様であったため苦労しましたが、tablesorterですべて対応できました。
+  details: ''
+- project: 監視ツールアプリ
+  start: 2020-05
+  end: 2022-01
+  role: 'フロントエンド
+
+    CRUD処理（Firestore）
+
+    コードレビュー'
+  technologies: React / Typescript / Javascript / Material-ui / Redux / Figma / Firestore / HTML5 / CSS3
+    / Github / React Router
+  review: true
+  from_initial: false
+  notes: メインはフロントまわりを担当していました。React、Material-uiを初めて触ったこともあり、最初の１，２ヶ月ほどは苦労しましたが、すでにある程度の実装ができあがっていたPJでもあったため、既存のソースをみながら対応できました。
+  details: ''
+- project: 商社向けパッケージ機能拡張案件
+  start: 2020-03
+  end: 2020-04
+  role: '設計書作成
+
+    ユニットテスト導入'
+  technologies: Moq / C# / WinForms / SQLServer / Github
+  review: false
+  from_initial: false
+  notes: ユニットテストの導入を初めて経験いたしました。
+  details: ''
+- project: 健康診断システムの導入
+  start: 2019-08
+  end: 2020-02
+  role: 'ユーザーとの打合せ
+
+    議事録作成
+
+    ベンダーとユーザーを交えての仕様検討
+
+    開発（詳細設計書作成、結合テスト仕様書作成、実施、プログラム仕様書作成、実装、単体テスト）
+
+    コードレビュー'
+  technologies: C# / WPF / SQLServer
+  review: true
+  from_initial: true
+  notes: 要件定義の段階から参画し、開発、導入まで担当いたしました。
+  details: ''
+- project: 健康診断システムの改修
+  start: 2019-04
+  end: 2019-10
+  role: '計測機器との連携システム開発　(詳細設計、プログラム実装、単体テスト)
+
+    画像取り込みシステム開発(プログラム実装、単体テスト)　
+
+    コードレビュー'
+  technologies: C# / WPF / SQLServer
+  review: true
+  from_initial: false
+  notes: 担当する開発業務の進捗がよかったため、はじめてコードレビューをすることになりました。
+  details: ''
+- project: 統計情報管理システム
+  start: 2019-04
+  end: 2019-06
+  role: 'フロントエンド
+
+    バックエンド
+
+    単体テスト仕様書作成/実施'
+  technologies: C# / ASP.NET / Javascript / HTML5 / CSS3 / SQLServer
+  review: false
+  from_initial: false
+  notes: ''
+  details: ''
+- project: 輸血システム
+  start: 2018-10
+  end: 2019-03
+  role: 'フロントエンド
+
+    バグ修正、単体テスト仕様書作成、実施
+
+    マニュアル作成'
+  technologies: C# / WPF / SQLServer / VB.NET / Excel
+  review: false
+  from_initial: false
+  notes: 施設への導入直前に参画しました。　施設毎にカスタマイズを行うにあたり、バグの修正を中心に開発に従事しました。
+  details: ''
+- project: 統計情報管理システム
+  start: 2018-01
+  end: 2018-09
+  role: 'フロントエンド
+
+    バックエンド'
+  technologies: C# / ASP.NET / Javascript / jQuery / HTML5 / CSS3 / SQLServer
+  review: false
+  from_initial: true
+  notes: 開発の初期段階から参画しました。　詳細設計書は既に作成済みであったため、画面のはりぼてを作成し、　バックエンドでのデータ処理の実装を行いました。
+  details: ''
+- project: スマホゲームのテスト
+  start: 2016-10
+  end: 2017-12
+  role: 'テスト仕様書作成
+
+    テスト項目作成
+
+    テスト実施'
+  technologies: Excel
+  review: false
+  from_initial: false
+  notes: スマホゲームにおけるテスト項目の作成と、テストを実施いたしました。
+  details: ''
