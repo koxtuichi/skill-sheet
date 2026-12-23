@@ -121,7 +121,6 @@ def details_text(s,exclude=None):
 def pj(item):
  a=item['anchor']
  flags=[]
- if item.get('review') is True:flags.append('コードレビュー')
  if item.get('from_initial') is True:flags.append('初期参画')
  extra=''.join(f'<span class="tag">{e(f)}</span>' for f in flags)
  d=f'<details><summary>担当内容の詳細</summary>{details_text(item["details"],a)}</details>' if item.get('details') else ''
@@ -129,7 +128,8 @@ def pj(item):
 levels=['自走・実装可能','実装可能','活用・制作可能','実務経験あり','個人開発経験あり','レビュー・確認','補助的に使用','学習・試作','学習・資格取得']
 def level_key(x):
  return (levels.index(x['level']) if x['level'] in levels else 99, x['skill'].casefold())
-work=sorted(work,key=level_key)
+usage_priority={'current_project':0,'recent_parallel':1,'past_or_unconfirmed':2}
+work=sorted(work,key=lambda x:(usage_priority.get(x.get('usage_group'),2),*level_key(x)))
 personal=sorted(personal,key=level_key)
 lopts=''.join(f'<option>{e(l)}</option>' for l in levels if any(x['level']==l for x in work))
 CSS="""
@@ -159,7 +159,7 @@ content=f'''<!doctype html>
 <section class="section" id="ai"><h2>生成AI・RAGの実績</h2><ul class="plain-list ai-cases">{"".join(ai_item(x) for x in profile['ai'])}</ul></section>
 <section class="section" id="autonomous"><h2>自走できる技術・担当できる範囲</h2><p class="section-intro">実装・レビュー・開発推進を担える領域を中心に、過去実務やレビュー・動作確認の範囲を明示。</p><ul class="plain-list">{"".join(map(aut,profile["autonomous"]))}</ul></section>
 <section class="section" id="work"><h2>スキルシート</h2><div class="controls"><div><label for="search">技術を検索</label><input id="search" type="search" placeholder="React、RAG など"></div><div><label for="level">対応レベル</label><select id="level"><option value="">すべて</option>{lopts}</select></div><button id="reset" type="button">解除</button><span class="count" id="count" role="status" aria-live="polite">{len(work)} 件</span></div><div class="table-wrap" role="region" tabindex="0" aria-label="仕事のスキル表"><table><thead><tr><th>スキル</th><th>対応レベル</th><th>実務内容</th></tr></thead><tbody id="work-rows">{"".join(map(tbl_row,work))}</tbody></table></div></section>
-<section class="section" id="career"><h2>職務経歴</h2><p class="section-intro">新しい順。実績の確認期間に基づいており、並行活動は別記。</p><div class="job-list">{"".join(map(pj,sorted(career,key=lambda r:r["end"],reverse=True)))}</div></section>
+<section class="section" id="career"><h2>職務経歴</h2><div class="job-list">{"".join(map(pj,sorted(career,key=lambda r:r["end"],reverse=True)))}</div></section>
 <section class="section" id="personal"><h2>個人開発</h2><div class="personal-prose">{"".join(f"<p>{personal_text(x)}</p>" for x in profile["personal_summary"])}</div></section>
 <section class="section"><h2>資格</h2><p><strong id="{next(x['anchor'] for x in personal if x['skill']=='Python3')}">{e(profile['qualification'])}</strong>　{e(profile['qualification_date'])}<br>{e(profile['qualification_reason'])}</p></section>
 </main><footer><span class="note">{e(profile['name'])} | スキルシート</span></footer><script>{JS}</script></body></html>'''

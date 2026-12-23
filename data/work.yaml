@@ -1,54 +1,67 @@
 - skill: API 設計・型定義（OpenAPI / Swagger）
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: API 仕様書と型定義の突き合わせ、Swagger の定義追加（超過判定）
 - skill: ASP.NET
+  usage_group: past_or_unconfirmed
   level: 自走・実装可能
   approach: ''
   experience: ''
 - skill: C#
+  usage_group: past_or_unconfirmed
   level: 自走・実装可能
   approach: ''
   experience: APIの作成を担当。LINQを使用。
 - skill: Claude Code / Cursor / GitHub Copilot
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: AGENTS.md（コーディングルール）の整備、Claude Code のスキル 6 本の作成と運用、Copilot のエージェント定義
 - skill: Cloudflare Workers / Slack API
+  usage_group: recent_parallel
   level: 自走・実装可能
   approach: 処理時間、障害時の挙動、再実行を意識。
   experience: Slackナレッジ検索のWorker、申請・承認・レポートフローのGitHub連携。
 - skill: Confluence / 仕様書・手順書
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: API ディレクトリ移管の手順書の更新、論点整理ページの作成、案件の振り返り資料、ブランチ状況ページ
 - skill: Gemini API
+  usage_group: recent_parallel
   level: 自走・実装可能
   approach: 根拠のない検索候補を除外。
   experience: Embedding・再ランキング・回答生成、呼び出し回数削減の実装。
 - skill: GitHub Actions
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: 'PR の変更ファイル一覧とサマリーを出すワークフローの作成、デプロイの OIDC 化のレビュー
 
     GitHub Actions上でESLintを実行するようにした。'
 - skill: jQuery
+  usage_group: past_or_unconfirmed
   level: 自走・実装可能
   approach: ''
   experience: ''
 - skill: Laravel
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: API の単体テストの改善、結合テスト用 Postman Collection の作成
 - skill: MySQL
+  usage_group: past_or_unconfirmed
   level: 自走・実装可能
   approach: ''
   experience: ''
 - skill: Node.js
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: ''
 - skill: PHP
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: 'Laravel の PHPUnit テストの改善（テスト時刻の固定、トレイトの追加）
@@ -57,80 +70,98 @@
 
     '
 - skill: PHPUnit
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: Carbon::setTestNow による時刻固定、FreezesTime トレイトの追加、dataProvider の修正
 - skill: Postman
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: 結合テストの Collection 作成（ログインの集約、テストケースの整理）
 - skill: Redux / react-redux
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: 画面専用 store の追加、dispatcher の戻り値設計（Promise）、使われない action・state の削除レビュー
 - skill: SQL Server
+  usage_group: past_or_unconfirmed
   level: 自走・実装可能
   approach: ''
   experience: ''
 - skill: Storybook / Ladle / VRT
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: ストーリーの追加と修正、マージで壊れた Storybook の復旧、ビジュアルリグレッションテスト
 - skill: tablesorter
+  usage_group: past_or_unconfirmed
   level: 自走・実装可能
   approach: ''
   experience: ''
 - skill: WPF
+  usage_group: past_or_unconfirmed
   level: 自走・実装可能
   approach: ''
   experience: ''
 - skill: ベクトルRAG / Embedding
+  usage_group: recent_parallel
   level: 自走・実装可能
   approach: 検索根拠を残し、失敗と0件を区別。
   experience: 社内発言の検索単位・インデックス生成、Gemini Embedding、コサイン類似度、LLM再ランキング、根拠付き回答、差分更新と回帰テスト。
 - skill: 手動の動作確認・不具合再現
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: 再現動画・スクリーンショットの作成、DevTools でのオフライン再現、2 端末での同時編集の確認
 - skill: 画面項目書（仕様の YAML 化）
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: 定型文案件で日々の記録・業務日誌・支援記録などの項目書を種別ごとに作成
 - skill: 障害福祉サービスの報酬・請求
+  usage_group: current_project
   level: 自走・実装可能
   approach: ''
   experience: 加算・減算（処遇改善加算、身体拘束廃止未実施減算、欠席時対応加算、定員超過減算など）、地域区分、開所日、延べ利用者数、サービス提供実績記録票
 - skill: ApexCharts
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: '・Y軸などを複数設定する際はグラフデータ分だけで設定を用意する
 
     ・useEffectではレンダリング終了しておらず、グラフ内のクラスが読み取れないので、setIntervalなどを利用する代替案が必要'
   experience: グラフ描画ライブラリ。
 - skill: Chakra UI
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: '・外部ファイル等にスタイルを書くと混乱してしまいやすいので、スタイルの定義は基本コンポーネントに直接書きたい
 
     ・StylePropsが便利なので積極的に使いたい'
   experience: ''
 - skill: CSS
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: ・idは一意となるような名前を考える（長い名前）
   experience: ''
 - skill: Firestore
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: '・セキュリティルールは必須
 
     ・データのアクセスパターンを考えてドキュメントとコレクションの設計を行う'
   experience: ''
 - skill: JavaScript
+  usage_group: current_project
   level: 実装可能
   approach: ''
   experience: 既存コードの保守、Node.js のスクリプト（PR 影響範囲マップの生成など）
 - skill: Material-UI (v3)
+  usage_group: current_project
   level: 実装可能
   approach: ''
   experience: withStyles / createStyles によるスタイル定義、インライン style の解消
 - skill: Next.js
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: '・SSGとSSRの使い分け
 
@@ -139,12 +170,14 @@
     SSRはグラフなどがある画面など'
   experience: ''
 - skill: React
+  usage_group: current_project
   level: 実装可能
   approach: '・スクロールイベントなどのレンダリングを避けたい箇所ではuseRefを積極的に使う
 
     ・useCallbackやuseMemoなどを積極的に使って無駄なレンダリングを抑える'
   experience: クラスコンポーネントから関数コンポーネントへの書き換え、共通コンポーネントの作成、モーダル・印刷プレビューの実装
 - skill: React Hook Form
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: '・watchよりもgetValueを使うようにする
 
@@ -153,22 +186,26 @@
     ・初期化したいときはsetValueではなくreset関数を使う（わかりやすい）'
   experience: ''
 - skill: React Router
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: '・Linkコンポーネントを使用する（必要なデータなどの受け渡しも）
 
     ・認証済み・未認証のユーザーでルーティングをわける'
   experience: ''
 - skill: Redux
+  usage_group: current_project
   level: 実装可能
   approach: '・過剰な使用を避け、コンポーネント固有の状態はuseStateで、複数のコンポーネントで共有する値はReduxで管理した。
 
     ・実装前に状態管理について計画する'
   experience: ''
 - skill: TanStack Table
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: ''
   experience: テーブル表示ライブラリ。
 - skill: TypeScript
+  usage_group: current_project
   level: 実装可能
   approach: '・積極的に既存で定義した型を使う（型名でそのpropsなどの意図がわかりやすい）
 
@@ -177,6 +214,7 @@
     ・anyやunknownは基本使わない'
   experience: 管理画面のコンポーネント、store、API 型定義、normalizer・initialValues の実装とテスト
 - skill: Zod
+  usage_group: past_or_unconfirmed
   level: 実装可能
   approach: '・型定義をしっかり行う（anyは使わない）
 
@@ -185,34 +223,42 @@
     ・refineを使う前に既存のもので検証できないか検討する'
   experience: ''
 - skill: babel
+  usage_group: past_or_unconfirmed
   level: 実務経験あり
   approach: ''
   experience: ''
 - skill: Claude / Artifacts
+  usage_group: current_project
   level: 実務経験あり
   approach: 成果物・設計や仕様検討の情報共有に活用。
   experience: チャットだけでなくArtifactsを利用した共有。
 - skill: CodeRabbit
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: AI レビューの指摘の取捨選択と対応
 - skill: date-fns
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: 日付パース、表示月変換、ローカル日付生成のユーティリティ化
 - skill: ESLint / Prettier / Oxlint / Oxfmt
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: 既存ルールでの開発、Oxlint・Oxfmt への移行 PR のレビュー
 - skill: Figma
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: デザインとの差異の確認と修正（余白・括弧表記など）
 - skill: Formik
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: 利用実績・事業所設定・利用者設定のフォーム、バリデーション、差分送信・セット送信
 - skill: Git / GitHub
+  usage_group: current_project
   level: 実務経験あり
   approach: '・mergeとrebaseの使い分け
 
@@ -223,50 +269,62 @@
     ・githubActionsでeslintなどを使って検証する'
   experience: エピックブランチとリリースブランチの統合、コンフリクトの解消、worktree を使った並行レビュー
 - skill: Jest / React Testing Library
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: normalizer・initialValues・コンポーネントの単体テスト、GWT 形式への統一、factory 化
 - skill: Jira
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: Jiraで要件・不具合・リリース課題を管理し、仕様確認から実装・レビューまで進めた。
 - skill: MCP 連携（Jira / Confluence / Slack / Figma / Google Sheets）
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: チケット・仕様書・Slack・コードを横断した調査と整合性チェックの自動化
 - skill: Obsidian
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: PR ごとの影響範囲を案件単位でまとめるナレッジグラフ
 - skill: webpack
+  usage_group: past_or_unconfirmed
   level: 実務経験あり
   approach: ''
   experience: ''
 - skill: YAML
+  usage_group: current_project
   level: 実務経験あり
   approach: ''
   experience: 画面項目書（仕様）を YAML で記述
 - skill: Docker / Redis / AWS ECS（レビュー・確認の範囲）
+  usage_group: current_project
   level: レビュー・確認
   approach: ''
   experience: 同時編集サーバー（業務システム）のローカル起動と動作確認
 - skill: Knip（未使用コード検出）
+  usage_group: current_project
   level: レビュー・確認
   approach: ''
   experience: 未使用ファイル・export・引数の削除のレビュー、CI でのエラー化のレビュー
 - skill: Rsbuild / Vitest
+  usage_group: current_project
   level: レビュー・確認
   approach: ''
   experience: Rsbuild でのビルド、Jest から Vitest への移行 PR のレビュー
 - skill: Yjs（CRDT）による同時編集
+  usage_group: current_project
   level: レビュー・確認
   approach: ''
   experience: 記録の同時編集機能のレビュー、動作確認、hook 分割のリファクタ案の提示
 - skill: Python
+  usage_group: current_project
   level: 補助的に使用
   approach: ''
   experience: Confluence ページ更新の補助スクリプト、ブランチ状況の同期スクリプト
 - skill: Shell (bash/zsh)
+  usage_group: current_project
   level: 補助的に使用
   approach: ''
   experience: 制度改定ごとのバージョン への一括移管用スクリプト（対象の洗い出し・移動・確認）
