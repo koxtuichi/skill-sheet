@@ -155,11 +155,11 @@ document.addEventListener('click',event=>{const a=event.target.closest('a.xref')
 window.addEventListener('hashchange',followHash); if(location.hash) followHash();
 """
 content=f'''<!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{e(profile['name'])}の職務経歴とスキル：React・TypeScript、チームリーダー、生成AI・RAG"><title>{e(profile['name'])} | スキルシート</title><style>{CSS}</style></head>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{e(profile['name'])}の職務経歴とスキル：React・TypeScript、チームリーダー、生成AIの活用"><title>{e(profile['name'])} | スキルシート</title><style>{CSS}</style></head>
 <body><a class="skip" href="#content">本文へ</a><header><h1>{e(profile['name'])}</h1><p class="subtitle">{e(profile['title'])}</p><p class="summary">{linked(profile['summary'])}</p></header>
 <main id="content">
 <section class="section" id="leadership"><h2>{e(profile['leadership']['title'])}</h2><p class="section-intro">{e(profile['leadership']['intro'])}</p><ul class="plain-list">{"".join(map(lead,profile['leadership']['items']))}</ul></section>
-<section class="section" id="ai"><h2>生成AI・RAGの実績</h2><ul class="plain-list ai-cases">{"".join(ai_item(x) for x in profile['ai'])}</ul></section>
+<section class="section" id="ai"><h2>生成AIの活用実績</h2><ul class="plain-list ai-cases">{"".join(ai_item(x) for x in profile['ai'])}</ul></section>
 <section class="section" id="autonomous"><h2>自走できる技術・担当できる範囲</h2><p class="section-intro">実装・レビュー・開発推進を担える領域を中心に、過去実務やレビュー・動作確認の範囲を明示。</p><ul class="plain-list">{"".join(map(aut,profile["autonomous"]))}</ul></section>
 <section class="section" id="work"><h2>スキルシート</h2><div class="controls"><div><label for="search">技術を検索</label><input id="search" type="search" placeholder="React、RAG など"></div><div><label for="level">対応レベル</label><select id="level"><option value="">すべて</option>{lopts}</select></div><button id="reset" type="button">解除</button><span class="count" id="count" role="status" aria-live="polite">{len(primary_work)} 件</span></div><div class="table-wrap" role="region" tabindex="0" aria-label="仕事のスキル表"><table><thead><tr><th>スキル</th><th>対応レベル</th><th>実務内容</th></tr></thead><tbody id="work-rows">{"".join(map(tbl_row,primary_work))}</tbody></table></div><div class="other-skills"><h3>その他のスキル</h3><p>{other_html}</p></div></section>
 <section class="section" id="career"><h2>職務経歴</h2><div class="job-list">{"".join(map(pj,sorted(career,key=lambda r:r["end"],reverse=True)))}</div></section>
