@@ -9,9 +9,7 @@
 - skill: C#
   level: 自走・実装可能
   approach: ''
-  experience: 'API作成をしていました。
-
-    LINQを使っています。'
+  experience: APIの作成を担当。LINQを使用。
 - skill: Claude Code / Cursor / GitHub Copilot
   level: 自走・実装可能
   approach: ''
@@ -33,7 +31,7 @@
   approach: ''
   experience: 'PR の変更ファイル一覧とサマリーを出すワークフローの作成、デプロイの OIDC 化のレビュー
 
-    ESLintをGithubActions上で行うようにしました'
+    GitHub Actions上でESLintを実行するようにした。'
 - skill: jQuery
   level: 自走・実装可能
   approach: ''
@@ -55,7 +53,7 @@
   approach: ''
   experience: 'Laravel の PHPUnit テストの改善（テスト時刻の固定、トレイトの追加）
 
-    APIの作成を担当していました。
+    APIの作成を担当。
 
     '
 - skill: PHPUnit
@@ -103,37 +101,37 @@
   approach: ''
   experience: 加算・減算（処遇改善加算、身体拘束廃止未実施減算、欠席時対応加算、定員超過減算など）、地域区分、開所日、延べ利用者数、サービス提供実績記録票
 - skill: ApexCharts
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・Y軸などを複数設定する際はグラフデータ分だけで設定を用意する
 
     ・useEffectではレンダリング終了しておらず、グラフ内のクラスが読み取れないので、setIntervalなどを利用する代替案が必要'
-  experience: グラフのライブラリです
+  experience: グラフ描画ライブラリ。
 - skill: Chakra UI
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・外部ファイル等にスタイルを書くと混乱してしまいやすいので、スタイルの定義は基本コンポーネントに直接書きたい
 
     ・StylePropsが便利なので積極的に使いたい'
   experience: ''
 - skill: CSS
-  level: コードレビュー可能
+  level: 実装可能
   approach: ・idは一意となるような名前を考える（長い名前）
   experience: ''
 - skill: Firestore
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・セキュリティルールは必須
 
     ・データのアクセスパターンを考えてドキュメントとコレクションの設計を行う'
   experience: ''
 - skill: JavaScript
-  level: コードレビュー可能
+  level: 実装可能
   approach: ''
   experience: 既存コードの保守、Node.js のスクリプト（PR 影響範囲マップの生成など）
 - skill: Material-UI (v3)
-  level: コードレビュー可能
+  level: 実装可能
   approach: ''
   experience: withStyles / createStyles によるスタイル定義、インライン style の解消
 - skill: Next.js
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・SSGとSSRの使い分け
 
     SSGは静的な説明ページなど
@@ -141,13 +139,13 @@
     SSRはグラフなどがある画面など'
   experience: ''
 - skill: React
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・スクロールイベントなどのレンダリングを避けたい箇所ではuseRefを積極的に使う
 
     ・useCallbackやuseMemoなどを積極的に使って無駄なレンダリングを抑える'
   experience: クラスコンポーネントから関数コンポーネントへの書き換え、共通コンポーネントの作成、モーダル・印刷プレビューの実装
 - skill: React Hook Form
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・watchよりもgetValueを使うようにする
 
     （パフォーマンスが落ちてしまうかもしれないため）
@@ -155,23 +153,23 @@
     ・初期化したいときはsetValueではなくreset関数を使う（わかりやすい）'
   experience: ''
 - skill: React Router
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・Linkコンポーネントを使用する（必要なデータなどの受け渡しも）
 
     ・認証済み・未認証のユーザーでルーティングをわける'
   experience: ''
 - skill: Redux
-  level: コードレビュー可能
-  approach: '・過剰に使用しないようにしました。コンポーネント固有の状態はuseStateを使うにし、reduxでは複数のコンポーネントで使う値を管理するようにしました。
+  level: 実装可能
+  approach: '・過剰な使用を避け、コンポーネント固有の状態はuseStateで、複数のコンポーネントで共有する値はReduxで管理した。
 
     ・実装前に状態管理について計画する'
   experience: ''
 - skill: TanStack Table
-  level: コードレビュー可能
+  level: 実装可能
   approach: ''
-  experience: テーブルのライブラリです
+  experience: テーブル表示ライブラリ。
 - skill: TypeScript
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・積極的に既存で定義した型を使う（型名でそのpropsなどの意図がわかりやすい）
 
     ・アサーションはできる限り行わない
@@ -179,7 +177,7 @@
     ・anyやunknownは基本使わない'
   experience: 管理画面のコンポーネント、store、API 型定義、normalizer・initialValues の実装とテスト
 - skill: Zod
-  level: コードレビュー可能
+  level: 実装可能
   approach: '・型定義をしっかり行う（anyは使わない）
 
     ・共通のバリデーションロジックはまとめる

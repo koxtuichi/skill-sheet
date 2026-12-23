@@ -1,9 +1,9 @@
 name: SK
 title: Webフロントエンドエンジニア／チームリーダー
-summary: React・TypeScriptで業務Webアプリケーションの設計・実装を自走し、チームの開発をリード。2023年からチームリーダーを経験し、2チーム・合計8名を取りまとめました。生成AIの開発活用とRAG・業務自動化の実装にも取り組んでいます。
+summary: React・TypeScriptで業務Webアプリケーションの設計・実装を自走し、チームの開発をリード。2023年からチームリーダーを経験し、2チーム・合計8名を取りまとめた。生成AIの開発活用とRAG・業務自動化の実装にも取り組んでいる。
 leadership:
   title: チームリーダー・マネジメント実績
-  intro: 2023年からチームリーダーとして開発を推進。2チーム・計8名の取りまとめを経験しました。
+  intro: 2023年からチームリーダーとして開発を推進。2チーム・計8名の取りまとめを経験。
   items:
   - title: チーム運営・プロセス改善
     description: 補助金案内アプリで開発初期からリードエンジニアとして参画し、KPTを実施。実装の共通化・細分化でメンバーが作業を進めやすい環境づくりを意識。
@@ -50,7 +50,7 @@ ai:
 qualification_date: 2017年11月取得
 personal_summary:
 - 個人では、[[Next.js]]（[[Next.js(AppRouter)|App Router]]）・[[SemanticUI（StyledComponent）|Semantic UI]]を使ったブログ運用システムを開発。[[Notion API]]や[[TweePy(TwitterAPI)|Tweepy]]で記事・画像を連携し、[[Vercel]]・[[AWS
-  Lambda]]を利用。[[OpenAI API]]で対話アプリも試作しました。
-- '[[Three.js]]・[[A-Frame (React)|A-Frame]]でVR写真展を試作し、[[Google Maps API]]を利用した訪問場所記録アプリや、[[Phaser3|Phaser 3]]によるWebホラーゲームを制作しました。'
-- 現在は[[ChatGPT]]・[[Antigravity]]を活用したシステム開発と動画制作に取り組んでいます。[[Python / Pillow|Python・Pillow]]で画像を描画し、[[Node.js / FFmpeg / Remotion|Node.js・FFmpeg・Remotion]]で音声、字幕、映像の合成・編集・書き出しを自動化しています。
-qualification_reason: エンジニアになる前、プログラミングの知識を示せるものが必要だと考え、この資格を取得しました。
+  Lambda]]を利用。[[OpenAI API]]で対話アプリも試作した。
+- '[[Three.js]]・[[A-Frame (React)|A-Frame]]でVR写真展を試作し、[[Google Maps API]]を利用した訪問場所記録アプリや、[[Phaser3|Phaser 3]]によるWebホラーゲームを制作した。'
+- 現在は[[ChatGPT]]・[[Antigravity]]を活用したシステム開発と動画制作に取り組んでいる。[[Python / Pillow|Python・Pillow]]で画像を描画し、[[Node.js / FFmpeg / Remotion|Node.js・FFmpeg・Remotion]]で音声、字幕、映像の合成・編集・書き出しを自動化している。
+qualification_reason: エンジニアになる前、プログラミングの知識を示せるものが必要だと考え、この資格を取得した。

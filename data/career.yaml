@@ -340,7 +340,7 @@
     TanStack(table) / SpreadSheet / zod / ESLint / GithubActions / CSS3
   review: true
   from_initial: true
-  notes: 共通のコンポーネント作成から、入力画面の実装や、iOSの画面表示崩れ対応などの細かいものまで行いました。またzodとReactHookFormを組み合わせたバリデーション実装も行いました。今回の開発ではなるべく１ファイルのコード量を減らし、細分化して、皆が実装しやすい環境であるように意識しました。
+  notes: 共通コンポーネント、入力画面、iOSの表示崩れへの対応、ZodとReact Hook Formによるバリデーションを実装。1ファイルあたりのコード量を抑えて細分化し、メンバーが実装しやすい環境づくりを意識した。
   details: ''
 - project: 販売支援アプリ
   start: 2022-06
@@ -352,7 +352,7 @@
     / HTML5 / CSS3 / Github / React Router
   review: true
   from_initial: true
-  notes: 主にグラフ周りを担当しました。画面側での表示と印刷用の画面も別途作成する必要があったのですが、ApexChartsを使用した上でグラフ上の特定の位置に吹き出しを表示するなどは苦労しました。
+  notes: 主にグラフを担当。画面表示と印刷用画面の両方を作成し、ApexChartsでグラフ上の特定位置に吹き出しを表示する要件に対応した。
   details: ''
 - project: ゲームデータベース
   start: 2022-02
@@ -365,7 +365,7 @@
   technologies: PHP / Laravel / jQuery / tablesorter / MySQL / HTML5 / CSS3 / Javascript / Github
   review: true
   from_initial: false
-  notes: ２０画面ほどに表があり、そのうち何箇所かは表の操作が特殊な仕様であったため苦労しましたが、tablesorterですべて対応できました。
+  notes: 約20画面の表を担当。一部の特殊な表操作も含め、tablesorterを使用して対応した。
   details: ''
 - project: 監視ツールアプリ
   start: 2020-05
@@ -379,7 +379,7 @@
     Router
   review: true
   from_initial: false
-  notes: メインはフロントまわりを担当していました。React、Material-uiを初めて触ったこともあり、最初の１，２ヶ月ほどは苦労しましたが、すでにある程度の実装ができあがっていたPJでもあったため、既存のソースをみながら対応できました。
+  notes: 主にフロントエンドを担当。ReactとMaterial-UIを初めて使用し、既存コードを読みながら機能実装に対応した。
   details: ''
 - project: 商社向けパッケージ機能拡張案件
   start: 2020-03
@@ -390,7 +390,7 @@
   technologies: Moq / C# / WinForms / SQLServer / Github
   review: false
   from_initial: false
-  notes: ユニットテストの導入を初めて経験いたしました。
+  notes: ユニットテストの導入を初めて経験。
   details: ''
 - project: 健康診断システムの導入
   start: 2019-08
@@ -407,7 +407,7 @@
   technologies: C# / WPF / SQLServer
   review: true
   from_initial: true
-  notes: 要件定義の段階から参画し、開発、導入まで担当いたしました。
+  notes: 要件定義から参画し、開発・導入まで担当。
   details: ''
 - project: 健康診断システムの改修
   start: 2019-04
@@ -420,7 +420,7 @@
   technologies: C# / WPF / SQLServer
   review: true
   from_initial: false
-  notes: 担当する開発業務の進捗がよかったため、はじめてコードレビューをすることになりました。
+  notes: 担当業務の進捗が順調だったため、初めてコードレビューを担当。
   details: ''
 - project: 統計情報管理システム
   start: 2019-04
@@ -446,7 +446,7 @@
   technologies: C# / WPF / SQLServer / VB.NET / Excel
   review: false
   from_initial: false
-  notes: 施設への導入直前に参画しました。　施設毎にカスタマイズを行うにあたり、バグの修正を中心に開発に従事しました。
+  notes: 施設への導入直前に参画。施設ごとのカスタマイズに伴う不具合修正を中心に担当。
   details: ''
 - project: 統計情報管理システム
   start: 2018-01
@@ -457,7 +457,7 @@
   technologies: C# / ASP.NET / Javascript / jQuery / HTML5 / CSS3 / SQLServer
   review: false
   from_initial: true
-  notes: 開発の初期段階から参画しました。　詳細設計書は既に作成済みであったため、画面のはりぼてを作成し、　バックエンドでのデータ処理の実装を行いました。
+  notes: 開発初期から参画。既存の詳細設計書をもとに画面のモックを作成し、バックエンドのデータ処理を実装。
   details: ''
 - project: スマホゲームのテスト
   start: 2016-10
@@ -470,5 +470,5 @@
   technologies: Excel
   review: false
   from_initial: false
-  notes: スマホゲームにおけるテスト項目の作成と、テストを実施いたしました。
+  notes: スマホゲームのテスト項目を作成し、テストを実施。
   details: ''
