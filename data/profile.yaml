@@ -32,15 +32,26 @@ autonomous:
   tech: C# / ASP.NET / SQL Server / PHP / Laravel / Firestore
 qualification: Python3エンジニア認定基礎試験
 ai:
-- Claude Artifactsによる情報・成果物共有
-- スプレッドシート管理の設計書をYAML化し、Git管理へ移行
-- Claude Codeのスキル6本・AI開発ルール整備、MCPによる仕様照合
-- Gemini EmbeddingのベクトルRAG、再ランキング、根拠付き回答を設計・実装
-- GitHub Actionsで検索データの差分更新・PR要約・CI自動化
-- 個人開発ではChatGPT・Antigravity、Python、Node.js、FFmpeg等を利用
+- title: 仕様の照合・不具合の調査
+  ai_role: Claude CodeとMCPで、Jiraの課題、Confluenceの仕様、Figmaのデザイン、Slackの経緯、コードを横断して調査。仕様の差異や不具合の経緯を整理させる。
+  human_role: 調査手順を再利用可能なスキルとして整備し、AIの指摘を元の資料・実装と突き合わせて、修正の要否や対応方針を判断する。
+  approach: 設計書はスプレッドシートからYAMLへ移行し、Gitで変更差分を確認できるようにした。Claude Artifactsは検討内容・成果物の共有に活用。
+- title: 開発ルールの整備・コードレビュー
+  ai_role: Claude CodeのスキルでPRのローカル確認やレビュー指摘への対応を支援。CodeRabbitで変更内容に対するレビュー指摘を出す。
+  human_role: AGENTS.mdに開発ルールを整理し、ディレクトリごとの規約や既存wikiとの整合性を管理。指摘を取捨選択し、必要な修正やレビューを担当する。
+  approach: AIに毎回異なる説明をするのではなく、ルール・調査手順を共通化して日々の実務で繰り返し利用。
+- title: 社内ナレッジ検索へのRAG実装
+  ai_role: Gemini Embeddingで検索用のベクトルを生成し、LLMで検索候補の再ランキングと根拠付き回答の生成を行う。
+  human_role: 検索単位とインデックス、コサイン類似度による検索、根拠のない候補を除外する条件、差分更新の仕組みを設計・実装し、回帰テストで検証。
+  approach: AIに検索全体を任せず、検索処理と根拠の確認を分離。未変更データは再計算せず、呼び出し回数を削減する仕組みを実装。
+- title: 開発チームの反復作業を自動化
+  ai_role: AI関連ニュースの整理や次回のLT案の作成など、開発チームで繰り返し発生する情報整理を支援。
+  human_role: Confluenceへの資料作成の仕組みを構築。別途GitHub ActionsでPRの変更ファイル一覧・サマリーを出す処理を作り、対象ファイルの除外や重複実行時の制御を設計した。
+  approach: AIの出力と定型的な処理を組み合わせ、チームが確認・活用できる形で情報を残す。
 qualification_date: 2017年11月取得
 personal_summary:
 - 個人では、[[Next.js]]（[[Next.js(AppRouter)|App Router]]）・[[SemanticUI（StyledComponent）|Semantic UI]]を使ったブログ運用システムを開発。[[Notion API]]や[[TweePy(TwitterAPI)|Tweepy]]で記事・画像を連携し、[[Vercel]]・[[AWS
   Lambda]]を利用。[[OpenAI API]]で対話アプリも試作しました。
 - '[[Three.js]]・[[A-Frame (React)|A-Frame]]でVR写真展を試作し、[[Google Maps API]]を利用した訪問場所記録アプリや、[[Phaser3|Phaser 3]]によるWebホラーゲームを制作しました。'
 - 現在は[[ChatGPT]]・[[Antigravity]]を活用したシステム開発と動画制作に取り組んでいます。[[Python / Pillow|Python・Pillow]]で画像を描画し、[[Node.js / FFmpeg / Remotion|Node.js・FFmpeg・Remotion]]で音声、字幕、映像の合成・編集・書き出しを自動化しています。
+qualification_reason: エンジニアになる前、プログラミングの知識を示せるものが必要だと考え、この資格を取得しました。
