@@ -123,7 +123,7 @@
   usage_group: current_project
   level: 実装可能
   approach: ''
-  experience: 加算・減算（処遇改善加算、身体拘束廃止未実施減算、欠席時対応加算、定員超過減算など）、地域区分、開所日、延べ利用者数、サービス提供実績記録票
+  experience: 複数サービスの報酬制度改定、加算・減算、地域区分、開所日・利用実績、請求・記録票対応。
 - skill: ApexCharts
   usage_group: past_or_unconfirmed
   level: 実装可能
