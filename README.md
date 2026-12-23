@@ -18,7 +18,7 @@ python scripts/build.py
 python -m http.server 8000 --directory dist
 ```
 
-ブラウザで http://localhost:8000 を開きます。生成した `dist/index.html` は直接開いても検索機能が動作します。
+ブラウザで http://localhost:8000 を開きます。生成した `dist/index.html` は直接開いても検索機能が動作します。案件名・技術名から対応する項目へ移動できる内部リンクと、安定したアンカーIDはビルド時に生成されます。
 
 ## GitHub Pages
 公開内容の確認後、Repository Settings → Pages → Source を **GitHub Actions** に設定します。初回は Actions → Build and deploy skill sheet → Run workflow。以降はmainのYAMLやビルドスクリプト変更で自動的にビルド・デプロイされます。
